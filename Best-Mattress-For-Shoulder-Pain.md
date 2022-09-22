@@ -16,4 +16,5 @@ Resources:
 
 [https://www.sleepfoundation.org/best-mattress/best-mattress-for-shoulder-pain](https://www.sleepfoundation.org/best-mattress/best-mattress-for-shoulder-pain)
 [https://www.healthline.com/health/healthy-sleep/best-mattress-for-shoulder-pain](https://www.healthline.com/health/healthy-sleep/best-mattress-for-shoulder-pain)
+
 [https://sleepopolis.com/best-mattress/best-mattress-for-shoulder-pain/](https://sleepopolis.com/best-mattress/best-mattress-for-shoulder-pain/)
